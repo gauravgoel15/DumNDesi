@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dum & Desi Resto — Food Menu | GYC Greater Noida</title>
-<meta name="description" content="Dum & Desi Resto - Authentic Indian Food Menu. Dine-in & Delivery. GF-01, Runway Suits, Gaur Yamuna City. Call: 8445307660">
+<meta name="description" content="Dum & Desi Resto - Authentic Indian Food Menu. Dine-in & Delivery. GFC-01, Runway Suits, Gaur Yamuna City. Call: 8445307660">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
 <style>
@@ -289,6 +289,41 @@ body {
 .pill-mock { background: #00796B; color: white; }
 .pill-hot { background: #6A1B9A; color: white; }
 .pill-water { background: #0277BD; color: white; }
+.pill-corn { background: #F9A825; color: #3A2A00; }
+.pill-paneercat { background: #8D6E63; color: white; }
+.pill-soya { background: #6D4C41; color: white; }
+.pill-mush { background: #4E342E; color: white; }
+.pill-rolls { background: #EF6C00; color: white; }
+.pill-chicken { background: #D84315; color: white; }
+.pill-mutton { background: #5D4037; color: white; }
+.pill-fish { background: #00695C; color: white; }
+.pill-daal { background: #F9A825; color: #3A2A00; }
+
+/* ── VEG / NON-VEG GROUP DIVIDER ── */
+.group-divider { display:flex; align-items:center; gap:14px; margin:40px 0 6px; }
+.group-divider:first-child { margin-top: 8px; }
+.gd-line { flex:1; height:2px; background:linear-gradient(90deg,transparent,var(--border)); }
+.gd-line.r { background:linear-gradient(90deg,var(--border),transparent); }
+.gd-label {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  padding: 3px 2px;
+}
+.gd-label.veg { color: var(--green); }
+.gd-label.nonveg { color: var(--red); }
+
+/* ── TASTE PROFILE LINE ── */
+.dish-taste {
+  font-size: 10px;
+  color: var(--gold);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-top: 4px;
+  line-height: 1.4;
+}
 
 .cat-line { flex:1; height:1.5px; background: var(--border); }
 .cat-line-l { margin-right: 14px; }
@@ -552,7 +587,7 @@ body {
 
 <!-- PRINT / SHARE BAR -->
 <div class="print-bar">
-  <div class="print-bar-left">Dum & Desi Resto · GF-01 Runway Suits, GYC · 8445307660</div>
+  <div class="print-bar-left">Dum & Desi Resto · GFC-01 Runway Suits, GYC · 8445307660</div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;">
     <button class="share-btn" onclick="shareMenu()">⬆ Share Menu</button>
     <button class="print-btn" onclick="window.print()">🖨 Save / Print</button>
@@ -571,7 +606,7 @@ body {
   <div class="cover-tagline">Clay Pot · Charcoal Fire · Slow Cooked · Authentic</div>
   <div class="cover-info">
     <div class="cover-phone">📞 8445307660</div>
-    <div class="cover-address">GF-01, Runway Suits, Gaur Yamuna City · Yamuna Expressway · Greater Noida</div>
+    <div class="cover-address">GFC-01, Runway Suits, Gaur Yamuna City · Yamuna Expressway · Greater Noida</div>
     <div class="cover-badges">
       <span class="cbadge">🍽 Dine-In</span>
       <span class="cbadge">🛵 Delivery</span>
@@ -603,736 +638,1691 @@ body {
 
   <div class="chef-note">
     <div class="cn-title">Chef's Note — The Fire Section</div>
-    <div class="cn-text">Every starter is cooked on live charcoal. The fat drips, smoke rises, flavour is born — chemistry no gas burner replicates. Please allow 15–18 minutes. Great things are never rushed.</div>
+    <div class="cn-text">Every starter is cooked on live charcoal or flash-fried to order. Please allow 15–20 minutes. Great things are never rushed.</div>
   </div>
 
-  <!-- VEG STARTERS -->
+  <div class="group-divider">
+    <div class="gd-line"></div>
+    <div class="gd-label veg">🌿 Vegetarian Starters</div>
+    <div class="gd-line r"></div>
+  </div>
+
   <div class="cat-hd">
     <div class="cat-line cat-line-l"></div>
-    <div class="cat-hd-pill pill-veg">🌿 Vegetarian Starters</div>
+    <div class="cat-hd-pill pill-veg">🌿 Veg Kababs &amp; Tikka</div>
     <div class="cat-line cat-line-r"></div>
   </div>
 
   <div class="grid2">
-
     <div class="dish">
       <div>
         <div class="dish-name-row">
           <span class="d-dot dv">●</span>
           <span class="dish-name">Hara Bhara Kabab</span>
+          
         </div>
         <div class="dish-cook">Charcoal Grilled</div>
         <div class="dish-desc">Spinach, green peas, potato &amp; paneer seekh — moisture squeezed dry, charcoal-kissed crust with a vibrant green heart.</div>
+        <div class="dish-taste">Earthy &amp; Herbaceous Core, Sweet &amp; Savory Balance, Aromatic Spice Accent</div>
       </div>
       <div>
-        <div class="dish-price">₹ 160</div>
-        <div class="dish-price-note"></div>
+        <div class="dish-price">₹ 240</div>
       </div>
     </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row">
-          <span class="d-dot dv">●</span>
-          <span class="dish-name">Paneer Tikka</span>
-          <span class="tag-sig">Signature</span>
-        </div>
-        <div class="dish-cook">Charcoal Grilled</div>
-        <div class="dish-desc">Pressed firm paneer in smoked mustard oil &amp; hung curd marinade, grilled on basalt stone on live charcoal for a mineral-smoky crust.</div>
-      </div>
-      <div>
-        <div class="dish-price">₹ 250</div>
-        <div class="dish-price-note"></div>
-      </div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row">
-          <span class="d-dot dv">●</span>
-          <span class="dish-name">Grilled Pineapple</span>
-        </div>
-        <div class="dish-cook">Charcoal Grilled</div>
-        <div class="dish-desc">Fresh pineapple rings in honey-lime-pepper glaze, charred until lacquered &amp; caramelized. Finished with kala namak &amp; chilli flakes.</div>
-      </div>
-      <div>
-        <div class="dish-price">₹ 120</div>
-        <div class="dish-price-note"></div>
-      </div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row">
-          <span class="d-dot dv">●</span>
-          <span class="dish-name">Veg Seekh Kabab</span>
-        </div>
-        <div class="dish-cook">Charcoal Grilled</div>
-        <div class="dish-desc">Beetroot, carrot, corn &amp; cheese seekh on flat iron skewers — smoky depth that meat-seekh lovers genuinely respect.</div>
-      </div>
-      <div>
-        <div class="dish-price">₹ 120</div>
-        <div class="dish-price-note"></div>
-      </div>
-    </div>
-
     <div class="dish">
       <div>
         <div class="dish-name-row">
           <span class="d-dot dv">●</span>
           <span class="dish-name">Dahi Kabab</span>
+          
         </div>
-        <div class="dish-cook"></div>
+        <div class="dish-cook">Deep Fried</div>
         <div class="dish-desc">Velvet-smooth patties of hung curd and grated paneer, delicately spiced with ginger and green chilies, shallow-fried to a crisp golden perfection.</div>
+        <div class="dish-taste">Tangy Creamy Core, Crisp Golden Shell, Mildly Spiced</div>
       </div>
       <div>
-        <div class="dish-price">₹ 220</div>
-        <div class="dish-price-note"></div>
+        <div class="dish-price">₹ 280</div>
       </div>
     </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Dhai Ke Shole</span>
+          
+        </div>
+        <div class="dish-cook">Deep Fried</div>
+        <div class="dish-desc">North Indian street food starter—crispy on the outside with a molten, creamy center inside.</div>
+        <div class="dish-taste">Golden Crunchy Exterior, Molten, Tangy Cream Center</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Gobhi 65</span>
+          
+        </div>
+        <div class="dish-cook">Deep Fried</div>
+        <div class="dish-desc">Cauliflower florets or paneer cubes marinated in a spiced cornstarch batter, deep-fried until crunchy, and tossed with curry leaves, slit green chilies, and yogurt.</div>
+        <div class="dish-taste">Spicy &amp; Tangy, Crispy Exterior, Curry-Leaf Aromatic</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 240</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Veg Cutlet</span>
+          
+        </div>
+        <div class="dish-cook">Shallow Fried</div>
+        <div class="dish-desc">Patties made of mashed beetroot, potatoes, and green peas, seasoned with fennel and South Indian spices, coated in breadcrumbs, and shallow-fried.</div>
+        <div class="dish-taste">Earthy &amp; Sweet, South-Indian Spiced, Crunchy Exterior</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 240</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Veg Galoti Kabab</span>
+          
+        </div>
+        <div class="dish-cook">Shallow Fried</div>
+        <div class="dish-desc">Melt-in-mouth Lucknowi-style patties of finely grated cauliflower, potato and paneer, shallow-fried on a tawa in ghee for a soft, spiced bite.</div>
+        <div class="dish-taste">Soft &amp; Melt-in-Mouth, Warm Aromatic Spice, Ghee-Rich</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Veg Seekh Kabab</span>
+          
+        </div>
+        <div class="dish-cook">Skewer Grilled</div>
+        <div class="dish-desc">Skewer-grilled kababs of finely grated mixed vegetables and paneer, bound with besan and spices, charred over live charcoal.</div>
+        <div class="dish-taste">Smoky &amp; Charred, Robust Spice, Firm Bite</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 240</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Veg Kaju Seekh Kabab</span>
+          
+        </div>
+        <div class="dish-cook">Skewer Grilled</div>
+        <div class="dish-desc">Vegetable seekh kababs studded with chopped cashew for a rich, nutty crunch, grilled on skewers over charcoal.</div>
+        <div class="dish-taste">Smoky &amp; Nutty, Rich, Robust Spice</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 310</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Kavli Seekh Kabab</span>
+          
+        </div>
+        <div class="dish-cook">Skewer Grilled</div>
+        <div class="dish-desc">Rustic, coarsely-textured flat seekh kababs of mixed vegetables and paneer, seared hard on charcoal for a smoky crust.</div>
+        <div class="dish-taste">Smoky &amp; Spicy, Rustic Texture, Bold</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 260</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Tandoori Stuff Aalo</span>
+          
+        </div>
+        <div class="dish-cook">Charcoal Grilled</div>
+        <div class="dish-desc">Baby potatoes hollowed and stuffed with a spiced paneer-cashew filling, marinated in mustard oil and curd, and grilled in the tandoor.</div>
+        <div class="dish-taste">Earthy &amp; Rich, Smoky Charcoal Notes, Mildly Spiced</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+  </div>
 
+  <div class="cat-hd">
+    <div class="cat-line cat-line-l"></div>
+    <div class="cat-hd-pill pill-corn">🌽 Corn Starters</div>
+    <div class="cat-line cat-line-r"></div>
+  </div>
+
+  <div class="grid2">
     <div class="dish">
       <div>
         <div class="dish-name-row">
           <span class="d-dot dv">●</span>
           <span class="dish-name">Crispy Corns</span>
-        </div>
-        <div class="dish-cook"></div>
-        <div class="dish-desc">Plump sweet corn kernels flash-fried to a shatteringly crisp golden crunch, tossed with cracked black pepper, spring onions, and a zesty squeeze of lime.</div>
-      </div>
-      <div>
-        <div class="dish-price">₹ 140</div>
-        <div class="dish-price-note"></div>
-      </div>
-    </div>
-
-     <div class="dish">
-      <div>
-        <div class="dish-name-row">
-          <span class="d-dot dv">●</span>
-          <span class="dish-name">French Fries</span>
+          
         </div>
         <div class="dish-cook">Deep Fried</div>
-        <div class="dish-desc">Golden, hand-cut potatoes flash-fried to a flawless, shatteringly crisp exterior with a fluffy, cloud-like center, lightly dusted with sea salt.</div>
-      </div>
-      <div>
-        <div class="dish-price">₹ 120</div>
-        <div class="dish-price-note"></div>
-      </div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row">
-          <span class="d-dot dv">●</span>
-          <span class="dish-name">Tandoori Chaap</span>
-        </div>
-        <div class="dish-cook">Tandoor Roasted</div>
-        <div class="dish-desc">Tandoor-roasted soy chaap infused with a rich, creamy cashew marinade and mild spices, grilled to perfection for a delicate, smoky elegance.</div>
-      </div>
-      <div>
-        <div class="dish-price">₹ 180</div>
-        <div class="dish-price-note"></div>
-      </div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row">
-          <span class="d-dot dv">●</span>
-          <span class="dish-name">Afgani Chaap</span>
-        </div>
-        <div class="dish-cook">Tandoor Roasted</div>
-        <div class="dish-desc">Tandoor-roasted soy chaap infused with a rich, creamy cashew marinade and mild spices, grilled to perfection for a delicate, smoky elegance.</div>
-      </div>
-      <div>
-        <div class="dish-price">₹ 230</div>
-        <div class="dish-price-note"></div>
-      </div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row">
-          <span class="d-dot dv">●</span>
-          <span class="dish-name">Malai Chaap</span>
-        </div>
-        <div class="dish-cook">Tandoor Roasted</div>
-        <div class="dish-desc">Tandoor-grilled soy chaap tossed in a lavish, buttery cream sauce infused with mild spices and fresh herbs for a truly indulgent bite.</div>
+        <div class="dish-desc">Plump sweet corn kernels flash-fried to a shatteringly crisp golden crunch, tossed with cracked black pepper, spring onions, and a zesty squeeze of lime.</div>
+        <div class="dish-taste">Crunchy &amp; Peppery, Zesty, Light</div>
       </div>
       <div>
         <div class="dish-price">₹ 220</div>
-        <div class="dish-price-note"></div>
       </div>
     </div>
-
-  <div class="dish">
+    <div class="dish">
       <div>
         <div class="dish-name-row">
           <span class="d-dot dv">●</span>
-          <span class="dish-name">Achari Chaap</span>
+          <span class="dish-name">Corn Steek</span>
+          
         </div>
-        <div class="dish-cook">Tandoor Roasted</div>
-        <div class="dish-desc">Tandoor-roasted soy chaap with the vibrant, tangy flavors of traditional Indian spices, charred for a delightfully smoky and savory finish.</div>
+        <div class="dish-cook">Shallow Fried</div>
+        <div class="dish-desc">Cheese-stuffed sweet corn and potato sticks, crumb-coated and shallow-fried until golden and crisp.</div>
+        <div class="dish-taste">Cheesy &amp; Mild, Crisp Exterior, Kid-Friendly</div>
       </div>
       <div>
-        <div class="dish-price">₹ 220</div>
-        <div class="dish-price-note"></div>
+        <div class="dish-price">₹ 240</div>
       </div>
     </div>
-    
-  </div><!-- /grid2 -->
-
-  <div class="platter">
-    <div class="platter-title">🌿 Tandoori Veg Platter</div>
-    <div class="platter-items">Hara Bhara Kabab (3) · Paneer Tikka (4) · Veg Seekh (3) · Grilled Pineapple (2)<br>Three chutneys · Laccha onion · Lime</div>
-    <div class="platter-price">₹ 480</div>
   </div>
 
-  <!-- NON-VEG STARTERS -->
   <div class="cat-hd">
     <div class="cat-line cat-line-l"></div>
-    <div class="cat-hd-pill pill-nveg">🔥 Non-Veg Starters</div>
+    <div class="cat-hd-pill pill-paneercat">🧀 Paneer Tikka</div>
     <div class="cat-line cat-line-r"></div>
   </div>
 
   <div class="grid2">
-
-<div class="dish">
+    <div class="dish">
       <div>
         <div class="dish-name-row">
-          <span class="d-dot dnv">●</span>
-          <span class="dish-name">Chicken Shawarma</span>
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Paneer Tikka</span>
+          
         </div>
         <div class="dish-cook">Charcoal Grilled</div>
-        <div class="dish-desc">Marinated, spiced chicken cooked on a vertical rotisserie and served in flatbreads with vegetables and sauces.</div>
+        <div class="dish-desc">Pressed firm paneer in smoked mustard oil &amp; hung curd marinade, grilled on basalt stone on live charcoal for a mineral-smoky crust.</div>
+        <div class="dish-taste">Smoky &amp; Charred, Tangy Marinade, Robust Spice</div>
       </div>
       <div>
-        <div class="dish-price">₹ 140</div>
-        <div class="dish-price-note"></div>
+        <div class="dish-price">₹ 310</div>
       </div>
     </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Malai Paneer Tikka</span>
+          
+        </div>
+        <div class="dish-cook">Tandoori</div>
+        <div class="dish-desc">Firm paneer cubes marinated in a rich cream, cashew and cheese paste, grilled gently in the tandoor for a mild, creamy tikka.</div>
+        <div class="dish-taste">Rich &amp; Creamy, Mild, Delicately Smoky</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 330</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Paneer - 65</span>
+          
+        </div>
+        <div class="dish-cook">Deep Fried</div>
+        <div class="dish-desc">Paneer cubes in a spiced corn-flour batter, deep-fried and tossed with curry leaves and green chilli, South-Indian style.</div>
+        <div class="dish-taste">Spicy &amp; Tangy, Crispy Exterior, Curry-Leaf Aromatic</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 310</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Kali Mirch Paneer Tikka</span>
+          
+        </div>
+        <div class="dish-cook">Charcoal Grilled</div>
+        <div class="dish-desc">Paneer marinated in curd, cream and coarsely-crushed black pepper, grilled in the tandoor for a sharp peppery bite.</div>
+        <div class="dish-taste">Sharp Peppery Heat, Smoky, Creamy Undertone</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 310</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Garlic Paneer Tikka</span>
+          
+        </div>
+        <div class="dish-cook">Charcoal Grilled</div>
+        <div class="dish-desc">Paneer cubes marinated in a generous garlic-curd blend and mustard oil, grilled in the tandoor for a bold garlicky tikka.</div>
+        <div class="dish-taste">Bold Garlicky, Smoky, Robust</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 310</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Haryali Paneer Tikka</span>
+          
+        </div>
+        <div class="dish-cook">Charcoal Grilled</div>
+        <div class="dish-desc">Paneer marinated in a vivid green spinach-coriander-mint paste with green chilli, grilled in the tandoor for an herbaceous tikka.</div>
+        <div class="dish-taste">Herbaceous &amp; Fresh, Mildly Spicy, Smoky</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 310</div>
+      </div>
+    </div>
+  </div>
 
+  <div class="cat-hd">
+    <div class="cat-line cat-line-l"></div>
+    <div class="cat-hd-pill pill-soya">🍢 Soya Chaap</div>
+    <div class="cat-line cat-line-r"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Tandoori Soya Chaap</span>
+          <span class="tag-fav">House Favourite</span>
+        </div>
+        <div class="dish-cook">Charcoal Grilled</div>
+        <div class="dish-desc">Tandoor-roasted soy chaap infused with a rich, creamy cashew marinade and mild spices, grilled to perfection for a delicate, smoky elegance.</div>
+        <div class="dish-taste">Smoky, charred, robust, and medium-spicy.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Afgani Soya Chaap</span>
+          
+        </div>
+        <div class="dish-cook">Tandoori</div>
+        <div class="dish-desc">Marinated in a luxurious blend of yogurt, melon seed paste, heavy cream, garlic, and kasuri methi, grilled to perfection and tossed in melted butter before serving.</div>
+        <div class="dish-taste">Rich, nutty, smoky, and mildly tangy.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 320</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Soya Malai Chaap Tikka</span>
+          
+        </div>
+        
+        <div class="dish-desc">Soya chaap pieces marinated in a rich mixture of hung curd, cashew paste, fresh cream, green cardamom, and white pepper, then grilled or air-fried until tender with light charred spots.</div>
+        <div class="dish-taste">Creamy, mildly spiced, velvety, and aromatic</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 310</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Soya Achari Chaap</span>
+          
+        </div>
+        
+        <div class="dish-desc">Marinated in a luxurious blend of yogurt, melon seed paste, heavy cream, garlic, and kasuri methi, grilled to perfection and tossed in melted butter before serving.</div>
+        <div class="dish-taste">Tangy, spicy, and pickle-infused</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 310</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Soya Chaap Pepper Fry</span>
+          
+        </div>
+        <div class="dish-cook">Shallow Fried</div>
+        <div class="dish-desc">Boiled chaap sliced into bite-sized rings, shallow-fried until crisp, and tossed with black pepper, chaat masala, onions, and lemon juice for a quick snack.</div>
+        <div class="dish-taste">Savory, peppery, and simple</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Paneer Stuffed Chaap</span>
+          
+        </div>
+        <div class="dish-cook">Charcoal Grilled</div>
+        <div class="dish-desc">Hollow soya chaap sticks stuffed with grated paneer, raisins, chopped cashews, green chilies, and coriander, coated in a smoky red tandoori marinade, and grilled until charred.</div>
+        <div class="dish-taste">Smoky, fiery punch, Rich Creamy Center, Sweet &amp; nutty Crunch</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 340</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Lemon Garlic Soya Chaap</span>
+          
+        </div>
+        <div class="dish-cook">Charcoal Grilled</div>
+        <div class="dish-desc">Pan-fried soya chaap tossed in a rich sauce made from minced garlic, green chilies, melted butter, fresh cilantro, and a generous squeeze of lemon juice.</div>
+        <div class="dish-taste">Zesty, garlicky, buttery, and refreshing</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 290</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cat-hd">
+    <div class="cat-line cat-line-l"></div>
+    <div class="cat-hd-pill pill-mush">🍄 Mushroom</div>
+    <div class="cat-line cat-line-r"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Tandoori Mushroom Tikka</span>
+          
+        </div>
+        <div class="dish-cook">Charcoal Grilled</div>
+        <div class="dish-desc">Whole button mushrooms marinated in thick hung curd (yogurt), mustard oil, ajwain (carom seeds), and tandoori spices. Skewered with onions and bell peppers, then grilled until lightly charred.</div>
+        <div class="dish-taste">Smoky &amp; Earthy, Charred, Mildly Spiced</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 240</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Stuffed Cheese Mushroom</span>
+          
+        </div>
+        <div class="dish-cook">Baked / Grilled</div>
+        <div class="dish-desc">Large mushroom caps stuffed with a savory filling made from finely chopped mushroom stems, garlic, herbs, and melted cheese (or paneer). Baked or pan-roasted until golden and soft.</div>
+        <div class="dish-taste">Cheesy &amp; Mild, Umami-Rich, Buttery</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Mushroom Pepper Fry</span>
+          
+        </div>
+        
+        <div class="dish-desc">A classic South Indian stir-fried appetizer where button mushrooms are tossed over high heat with freshly cracked black pepper, curry leaves, mustard seeds, and garlic.</div>
+        <div class="dish-taste">Peppery &amp; Savory, Earthy, Quick-Fried</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 240</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Mushroom 65</span>
+          
+        </div>
+        <div class="dish-cook">Deep Fried</div>
+        <div class="dish-desc">Button mushrooms coated in a spiced cornstarch and rice flour batter, deep-fried until crunchy, and then tossed in a tempered mix of curry leaves, green chilies, yogurt, and red chili sauce.</div>
+        <div class="dish-taste">Spicy &amp; Tangy, Crispy Exterior, Curry-Leaf Aromatic</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 240</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cat-hd">
+    <div class="cat-line cat-line-l"></div>
+    <div class="cat-hd-pill pill-rolls">🌯 Rolls &amp; Wraps</div>
+    <div class="cat-line cat-line-r"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Veg Kabab Roll</span>
+          
+        </div>
+        
+        <div class="dish-desc">A griddled wrap rolled with a spiced mixed-vegetable kabab, onions and mint chutney — a quick handheld street-style favourite.</div>
+        <div class="dish-taste">Savory &amp; Tangy, Handheld Comfort, Mildly Spiced</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 210</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Galoti Kabab Roll</span>
+          
+        </div>
+        
+        <div class="dish-desc">Griddled wrap filled with a soft, melt-in-mouth vegetable galouti kabab, onions and mint chutney, Lucknowi street-style.</div>
+        <div class="dish-taste">Soft &amp; Melt-in-Mouth, Warm Spice, Ghee-Rich</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 210</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Paneer Tikka Roll</span>
+          <span class="tag-fav">House Favourite</span>
+        </div>
+        <div class="dish-cook">Tandoori</div>
+        <div class="dish-desc">Cottage cheese cubes marinated in yogurt and tandoori spices, grilled with onions and bell peppers, and drizzled with mint-coriander chutney.</div>
+        <div class="dish-taste">Smoky &amp; Tangy, Creamy Filling, Handheld</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 240</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Chilli Paneer Roll</span>
+          
+        </div>
+        
+        <div class="dish-desc">Indo-Chinese street food style featuring paneer tossed in soy sauce, chili sauce, capsicum, and garlic wrapped in a crispy paratha.</div>
+        <div class="dish-taste">Spicy &amp; Tangy, Indo-Chinese, Bold</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 240</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="group-divider">
+    <div class="gd-line"></div>
+    <div class="gd-label nonveg">🍗 Non-Vegetarian Starters</div>
+    <div class="gd-line r"></div>
+  </div>
+
+  <div class="cat-hd">
+    <div class="cat-line cat-line-l"></div>
+    <div class="cat-hd-pill pill-chicken">🍗 Chicken</div>
+    <div class="cat-line cat-line-r"></div>
+  </div>
+
+  <div class="grid2">
     <div class="dish">
       <div>
         <div class="dish-name-row">
           <span class="d-dot dnv">●</span>
-          <span class="dish-name">Chicken Seekh Kabab</span>
+          <span class="dish-name">Tandoori Chicken</span>
+          
         </div>
         <div class="dish-cook">Charcoal Grilled</div>
-        <div class="dish-desc">Chicken thigh mince — never breast — with raw papaya, fresh mint &amp; roasted chana dal. Grilled on white-hot charcoal, rotated every 45 sec.</div>
+        <div class="dish-desc">The iconic bone-in chicken marinated twice and roasted to perfection.</div>
+        <div class="dish-taste">Smoky, spicy, tangy, and earthy.</div>
       </div>
       <div>
-        <div class="dish-price">₹ 160</div>
-        <div class="dish-price-note"></div>
+        <div class="dish-price">₹ 350 / ₹ 650</div><div class="dish-price-note">Half / Full</div>
       </div>
     </div>
-
-        <div class="dish">
-      <div>
-        <div class="dish-name-row">
-          <span class="d-dot dnv">●</span>
-          <span class="dish-name">Chicken Tangdi Kabab</span>
-        </div>
-        <div class="dish-cook">Charcoal Grilled</div>
-        <div class="dish-desc">Whole drumstick scored to bone, double-marinated 6 hours. Slow charcoal grill — bone conducts heat inward while charcoal chars the exterior. Juices must run clear, every time.</div>
-      </div>
-      <div>
-        <div class="dish-price">₹ 280</div>
-        <div class="dish-price-note"></div>
-      </div>
-    </div>
-
     <div class="dish">
       <div>
         <div class="dish-name-row">
           <span class="d-dot dnv">●</span>
           <span class="dish-name">Chicken Tikka</span>
+          <span class="tag-fav">House Favourite</span>
         </div>
         <div class="dish-cook">Charcoal Grilled</div>
-        <div class="dish-desc">Boneless thigh in Kashmiri chilli &amp; hung curd marinade, charcoal-blistered. Those dark char edges on the curd coating are the most flavourful bites.</div>
+        <div class="dish-desc">Bite-sized boneless chicken pieces charred on skewers.</div>
+        <div class="dish-taste">Spicy, robust, slightly tangy with a strong smoky char.</div>
       </div>
       <div>
-        <div class="dish-price">₹ 280</div>
-        <div class="dish-price-note"></div>
+        <div class="dish-price">₹ 300 / ₹ 550</div><div class="dish-price-note">Half / Full</div>
       </div>
     </div>
-
     <div class="dish">
       <div>
         <div class="dish-name-row">
           <span class="d-dot dnv">●</span>
-          <span class="dish-name">Malai Chicken Tikka</span>
+          <span class="dish-name">Murgh Malai Tikka</span>
+          
+        </div>
+        <div class="dish-cook">Tandoori</div>
+        <div class="dish-desc">A luxurious, melt-in-the-mouth kebab marinated in cream and cheese.</div>
+        <div class="dish-taste">Mild, buttery, creamy, with subtle hints of cardamom.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 350 / ₹ 650</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Chicken Seekh Kebab</span>
+          
+        </div>
+        <div class="dish-cook">Skewer Grilled</div>
+        <div class="dish-desc">Spiced minced chicken molded onto skewers and grilled.</div>
+        <div class="dish-taste">Juicy, savory, moderately spicy, and aromatic.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Tangdi Kebab</span>
+          
         </div>
         <div class="dish-cook">Charcoal Grilled</div>
-        <div class="dish-desc">Six juicy, boneless chicken pieces marinated in a rich blend of fresh cream, yogurt, and mild aromatic spices, char-grilled to melt-in-your-mouth perfection.</div>
+        <div class="dish-desc">Whole chicken drumsticks marinated and roasted until juicy.</div>
+        <div class="dish-taste">Rich, succulent, mildly spiced with a nutty undertone.</div>
       </div>
       <div>
         <div class="dish-price">₹ 320</div>
-        <div class="dish-price-note"></div>
       </div>
     </div>
-
     <div class="dish">
       <div>
         <div class="dish-name-row">
           <span class="d-dot dnv">●</span>
-          <span class="dish-name">Afgani Chicken Tikka</span>
+          <span class="dish-name">Kalmi Kebab</span>
+          
         </div>
-        <div class="dish-cook">Charcoal Grilled</div>
-        <div class="dish-desc">Six tender, boneless chicken chunks marinated in a rich blend of yogurt, cashew paste, and mild Afghani spices, grilled to smoky perfection in the tandoor.</div>
+        
+        <div class="dish-desc">A rich Mughlai preparation usually made with bone-in thighs.</div>
+        <div class="dish-taste">Nutty, aromatic, luxurious, with a subtle sweetness.</div>
       </div>
       <div>
-        <div class="dish-price">₹ 380</div>
-        <div class="dish-price-note"></div>
+        <div class="dish-price">₹ 320</div>
       </div>
     </div>
-
-        <div class="dish">
+    <div class="dish">
       <div>
         <div class="dish-name-row">
           <span class="d-dot dnv">●</span>
-          <span class="dish-name">Chicken Lolipop</span>
+          <span class="dish-name">Chicken Galoti Kabab</span>
+          
         </div>
-        <div class="dish-cook">Charcoal Grilled</div>
-        <div class="dish-desc">Four pieces of frenched chicken wings marinated in Indo-Chinese spices, batter-coated, and deep-fried to a perfect golden crunch. Served with fiery Schezwan sauce.</div>
+        <div class="dish-cook">Shallow Fried</div>
+        <div class="dish-desc">A clay-oven adaptation of the legendary melt-in-mouth Awadhi minced patty.</div>
+        <div class="dish-taste">Rich, buttery, smooth, infused with royal Mughlai spices.</div>
       </div>
       <div>
         <div class="dish-price">₹ 280</div>
-        <div class="dish-price-note"></div>
       </div>
     </div>
-    
+  </div>
+
+  <div class="cat-hd">
+    <div class="cat-line cat-line-l"></div>
+    <div class="cat-hd-pill pill-mutton">🐐 Mutton</div>
+    <div class="cat-line cat-line-r"></div>
+  </div>
+
+  <div class="grid2">
     <div class="dish">
       <div>
         <div class="dish-name-row">
           <span class="d-dot dnv">●</span>
-          <span class="dish-name">Mutton Seekh Kabab</span>
+          <span class="dish-name">Mutton Seekh Kebab</span>
+          
+        </div>
+        <div class="dish-cook">Skewer Grilled</div>
+        <div class="dish-desc">Juicy, minced mutton molded onto long skewers and roasted to perfection.</div>
+        <div class="dish-taste">Savory, moderately spicy, smoky, and meat-forward.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 480</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Mutton Boti Kebab</span>
+          
         </div>
         <div class="dish-cook">Charcoal Grilled</div>
-        <div class="dish-desc">Mutton leg mince with 30% mutton fat — the fat ratio is the secret. Fried onion paste, fresh herbs, coarsely ground spices. The fat drips onto live coals.</div>
+        <div class="dish-desc">Bite-sized boneless mutton cubes marinated in spiced yogurt and grilled.</div>
+        <div class="dish-taste">Earthy, medium-spicy, with charred smoky tones.</div>
       </div>
       <div>
-        <div class="dish-price">₹ 260</div>
-        <div class="dish-price-note"></div>
+        <div class="dish-price">₹ 450</div>
       </div>
     </div>
-
     <div class="dish">
       <div>
         <div class="dish-name-row">
           <span class="d-dot dnv">●</span>
-          <span class="dish-name">Mutton Patthar Kabab</span>
-          <span class="tag-sig">Signature</span>
+          <span class="dish-name">Kasturi Mutton Tikka</span>
+          
         </div>
-        <div class="dish-cook">Stone Grilled · Basalt on Charcoal</div>
-        <div class="dish-desc">Mutton leg sliced thin, pounded to 3mm, double-tenderized with raw papaya &amp; kachri. Cooked on seasoned basalt stone on charcoal — mineral-smoky crust unlike any grill.</div>
+        
+        <div class="dish-desc">Succulent mutton chunks infused with fragrant dried fenugreek leaves.</div>
+        <div class="dish-taste">Tangy, sour-spicy, pungent, and sharp.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 450</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Mutton Galouti Kebab</span>
+          
+        </div>
+        <div class="dish-cook">Shallow Fried</div>
+        <div class="dish-desc">A clay-oven adaptation of the legendary melt-in-mouth Awadhi minced patty.</div>
+        <div class="dish-taste">Rich, buttery, smooth, infused with royal Mughlai spices.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 480</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cat-hd">
+    <div class="cat-line cat-line-l"></div>
+    <div class="cat-hd-pill pill-fish">🐟 Fish &amp; Seafood</div>
+    <div class="cat-line cat-line-r"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Amritsari Fish Tikka</span>
+          
+        </div>
+        <div class="dish-cook">Deep Fried</div>
+        <div class="dish-desc">A famous street-food icon from Punjab. Cubes of firm white fish are marinated in carom seeds, spiced yogurt, and gram flour before skewering.</div>
+        <div class="dish-taste">Crunchy outer crust, tangy, fiery, with a distinct hit of carom seeds.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 320</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Tandoori Whole Pomfret</span>
+          
+        </div>
+        <div class="dish-cook">Charcoal Grilled</div>
+        <div class="dish-desc">Whole pomfret lightly scored and coated in a fiery, classic red tandoori marinade, then cooked whole on skewers until smoky and charred.</div>
+        <div class="dish-taste">Smoky, robustly spicy, citrusy, with rich crispy skin.</div>
       </div>
       <div>
         <div class="dish-price">₹ 380</div>
-        <div class="dish-price-note"></div>
       </div>
     </div>
-
-    <div class="dish" style="grid-column: span 1;">
-      <!-- spacer for grid -->
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Malai Fish Tikka</span>
+          
+        </div>
+        <div class="dish-cook">Tandoori</div>
+        <div class="dish-desc">A regal, delicate starter where soft fish chunks are steeped in a velvety marinade of cream, cashew paste, and light cheese.</div>
+        <div class="dish-taste">Rich, buttery, mild, with subtle hints of green cardamom and white pepper.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 600</div>
+      </div>
     </div>
-
-  </div><!-- /grid2 -->
-
-  <div class="platter">
-    <div class="platter-title">🔥 Tandoori Non-Veg Platter</div>
-    <div class="platter-items">Chicken Seekh (2) · Mutton Seekh (2) · Chicken Tikka (4) · Chicken Tangdi (2)<br>Three chutneys · Laccha onion · Lime</div>
-    <div class="platter-price">₹ 720</div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Kasundi Fish Tikka</span>
+          
+        </div>
+        <div class="dish-cook">Tandoori</div>
+        <div class="dish-desc">A Bengali-inspired tandoori dish utilizing Kasundi (fermented Bengali mustard sauce) for an intense flavor punch.</div>
+        <div class="dish-taste">Pungent, sharp, fiery, and deeply savory.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 320</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Surmai Tandoori Steaks</span>
+          
+        </div>
+        <div class="dish-cook">Charcoal Grilled</div>
+        <div class="dish-desc">Thick cross-cut steaks of Kingfish skewered horizontally and charred over high heat, preserving the juicy center.</div>
+        <div class="dish-taste">Meaty, bold, moderately spicy, with charcoal depth.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 720</div>
+      </div>
+    </div>
   </div>
 
 </div>
 </section>
 
-<!-- ══════════════════════════════════════════ MAINS -->
 <section class="section" id="sec-mains">
 <div class="wrap">
 
   <div class="chef-note">
-    <div class="cn-title">Chef's Note — The Slow Fire Kitchen</div>
-    <div class="cn-text">Every gravy begins with a bhuno — 20 minutes of continuous cooking until oil separates three times. The clay pot breathes, charcoal speaks. What arrives has been cooking for hours before you ordered.</div>
+    <div class="cn-title">Chef's Note — The Slow Section</div>
+    <div class="cn-text">Our curries and daals are simmered fresh in small batches through service — never held for hours. Please allow 20–35 minutes for mains, longer for slow-braised specialities.</div>
   </div>
 
-  <!-- VEG MAINS -->
+  <div class="group-divider">
+    <div class="gd-line"></div>
+    <div class="gd-label veg">🌿 Vegetarian Mains</div>
+    <div class="gd-line r"></div>
+  </div>
+
   <div class="cat-hd">
     <div class="cat-line cat-line-l"></div>
-    <div class="cat-hd-pill pill-veg">🌱 Vegetarian Mains</div>
+    <div class="cat-hd-pill pill-daal">🍲 Daal</div>
     <div class="cat-line cat-line-r"></div>
   </div>
 
   <div class="grid2">
-
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dv">●</span><span class="dish-name">Dal Makhni</span></div>
-        <div class="dish-cook">Clay Pot · 3-Hour Slow Simmer</div>
-        <div class="dish-desc">Whole black urad &amp; rajma simmered 3 hrs in clay pot with butter &amp; cream. Finished with cold butter off heat for the restaurant gloss.</div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Daal Tadka</span>
+          
+        </div>
+        
+        <div class="dish-desc">Everyday yellow lentils simmered soft and finished with a sizzling ghee tempering of cumin, dried chilli and garlic.</div>
+        <div class="dish-taste">Earthy &amp; Mild, Comforting, Garlic-Tempered</div>
       </div>
-      <div><div class="dish-price">₹ 220</div></div>
-    </div>
-
-    <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dv">●</span><span class="dish-name">Dal Tadka</span><span class="tag-fav">House Favourite</span></div>
-        <div class="dish-cook">Pressure Cooked · Live Ghee Tadka</div>
-        <div class="dish-desc">Arhar dal cooked smooth, finished with a sizzling ghee tadka of cumin, dried red chilli &amp; hing poured tableside. The hissing sound is the flavour.</div>
+        <div class="dish-price">₹ 220</div>
       </div>
-      <div><div class="dish-price">₹ 240</div></div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dv">●</span><span class="dish-name">Kadai Paneer</span></div>
-        <div class="dish-cook">Clay Pot on Charcoal Sigri</div>
-        <div class="dish-desc">Freshly ground kadhai masala — coriander &amp; dried red chilli dry-roasted in the clay pot itself. Capsicum stays crunchy. No cream. Masala is the richness.</div>
-      </div>
-      <div><div class="dish-price">₹ 280</div></div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dv">●</span><span class="dish-name">Paneer Lababdar</span></div>
-        <div class="dish-cook">Clay Pot · Slow Reduced</div>
-        <div class="dish-desc">Rich tomato &amp; cashew gravy slow-reduced until it coats a spoon. Thick-cut paneer rested off heat, finished with double cream. Silky, luxurious.</div>
-      </div>
-      <div><div class="dish-price">₹ 280</div></div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dv">●</span><span class="dish-name">Paneer Do Pyaza</span></div>
-        <div class="dish-cook">Clay Pot on Charcoal</div>
-        <div class="dish-desc">Two-onion technique — first batch cooked to golden paste for depth, second added chunky for bite. No cream. Caramelized onion IS the sauce.</div>
-      </div>
-      <div><div class="dish-price">₹ 280</div></div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dv">●</span><span class="dish-name">Shahi Paneer</span><span class="tag-sig">Signature</span></div>
-        <div class="dish-cook"></div>
-        <div class="dish-desc">Soft paneer cubes simmered in a rich, creamy tomato and cashew nut gravy, delicately flavored with cardamom and traditional aromatic spices.</div>
-      </div>
-      <div><div class="dish-price">₹ 320</div></div>
     </div>
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dv">●</span><span class="dish-name">Paneer Khurchan</span><span class="tag-sig">Signature</span></div>
-        <div class="dish-cook">Clay Pot on Charcoal · Khurchan Technique</div>
-        <div class="dish-desc">Masala cooked until it sticks to the clay wall, scraped back — three cycles of this creates impossible-in-steel caramelized depth. Paneer in thick slices.</div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Daal Makhni</span>
+          <span class="tag-sig">Signature</span>
+        </div>
+        
+        <div class="dish-desc">Whole black lentils and kidney beans slow-simmered for hours with butter and cream into a rich, velvety signature daal.</div>
+        <div class="dish-taste">Rich &amp; Creamy, Buttery, Deeply Comforting</div>
       </div>
-      <div><div class="dish-price">₹ 320</div></div>
-    </div>
-
-    <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dv">●</span><span class="dish-name">Malai Kofta</span><span class="tag-sig">Signature</span></div>
-        <div class="dish-cook"></div>
-        <div class="dish-desc">Deep-fried paneer and potato dumplings (koftas) simmered in a rich, velvety tomato and cashew nut gravy, finished with a drizzle of fresh cream.</div>
+        <div class="dish-price">₹ 240</div>
       </div>
-      <div><div class="dish-price">₹ 320</div></div>
     </div>
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dv">●</span><span class="dish-name">Kadai Chaap</span></div>
-        <div class="dish-cook">Clay Pot on Charcoal Sigri</div>
-        <div class="dish-desc">Soya chaap in freshly ground kadhai masala with capsicum, onion &amp; tomato on charcoal. Slight char on the chaap. Serious restaurant cooking for chaap lovers.</div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Pappu Charu</span>
+          
+        </div>
+        
+        <div class="dish-desc">A thinner, soup-like dal from Andhra made by boiling toor dal with tamarind water, tomatoes, onions, green chilies, and a fragrant tempering of garlic, mustard, and curry leaves.</div>
+        <div class="dish-taste">Tangy, spicy, and soul-soothing</div>
       </div>
-      <div><div class="dish-price">₹ 280</div></div>
+      <div>
+        <div class="dish-price">₹ 230</div>
+      </div>
     </div>
-
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dv">●</span><span class="dish-name">Masala Chaap</span></div>
-        <div class="dish-cook">Clay Pot · Bhuna Masala</div>
-        <div class="dish-desc">Soya chaap in thick, bhuna onion-tomato masala until sauce clings to every piece. Finished with kasuri methi &amp; swirl of cream. Rich &amp; coating.</div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Avadhi Daal</span>
+          
+        </div>
+        
+        <div class="dish-desc">Toor dal is slow-cooked with milk, cream, and yogurt instead of water, then tempered with ghee, cloves, cardamom, and saffron. It is traditionally smoked using a hot charcoal piece (Dhungar method)</div>
+        <div class="dish-taste">Aromatic, creamy, and mildly sweet</div>
       </div>
-      <div><div class="dish-price">₹ 280</div></div>
-    </div>
-
-     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dv">●</span><span class="dish-name">Mix Veg</span></div>
-        <div class="dish-cook">Bhuna Masala</div>
-        <div class="dish-desc">A vibrant medley of fresh seasonal vegetables—including carrots, peas, beans, and potatoes—simmered to perfection in a traditionally spiced onion & tomato.</div>
+        <div class="dish-price">₹ 220</div>
       </div>
-      <div><div class="dish-price">₹ 280</div></div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Navratan Daal</span>
+          
+        </div>
+        
+        <div class="dish-desc">A wholesome blend of five lentils simmered With Ginger and Garlic and a light ghee tempering, mildly spiced and nutritious.</div>
+        <div class="dish-taste">Mild &amp; Wholesome, Earthy, Lightly Spiced</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 220</div>
+      </div>
     </div>
   </div>
 
-  <!-- EGG MAINS -->
   <div class="cat-hd">
     <div class="cat-line cat-line-l"></div>
-    <div class="cat-hd-pill pill-egg">🥚 Egg Mains</div>
+    <div class="cat-hd-pill pill-veg">🌿 Veg Curries</div>
     <div class="cat-line cat-line-r"></div>
   </div>
 
   <div class="grid2">
-
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Egg Curry</span></div>
-        <div class="dish-cook">Clay Pot · Bhuna Base</div>
-        <div class="dish-desc">Hard-boiled eggs pricked &amp; fried golden in clay pot, returned to a deep bhuna tomato-onion gravy. Pricking lets masala enter — not just coat.</div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Mix Veg</span>
+          
+        </div>
+        
+        <div class="dish-desc">Seasonal vegetables simmered in a light, mildly-spiced onion-tomato gravy — a comforting everyday favourite.</div>
+        <div class="dish-taste">Mild &amp; Comforting, Everyday, Lightly Spiced</div>
       </div>
-      <div><div class="dish-price">₹ 250</div></div>
+      <div>
+        <div class="dish-price">₹ 220</div>
+      </div>
     </div>
-
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Egg Khurchan</span><span class="tag-sig">Signature</span></div>
-        <div class="dish-cook">Clay Pot on Charcoal · Khurchan Technique</div>
-        <div class="dish-desc">Masala built by scraping the clay wall three times, then beaten eggs folded slowly every 40 sec. Clay's carryover heat finishes the last 20%. Soft, large folds — never fine scramble.</div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Malai Kofta</span>
+          
+        </div>
+        
+        <div class="dish-desc">Deep-fried potato and paneer dumplings served in a rich, creamy cashew-tomato gravy — a beloved restaurant classic.</div>
+        <div class="dish-taste">Rich &amp; Creamy, Mildly Sweet, Indulgent</div>
       </div>
-      <div><div class="dish-price">₹ 310</div></div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
     </div>
-
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Dam Aloo</span>
+          
+        </div>
+        
+        <div class="dish-desc">Baby potatoes fork-pricked and fried until golden, then slow-cooked (dum) in a rich yogurt-based (Kashmiri) or tomato-cashew (Banarasi) gravy scented with fennel and dry ginger.</div>
+        <div class="dish-taste">Rich &amp; Aromatic, Tangy Curd Base, Kashmiri-Spiced</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 220</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Veg Kolhapuri</span>
+          
+        </div>
+        
+        <div class="dish-desc">A fiery, aromatic curry from Maharashtra made with mixed vegetables (carrots, peas, beans, capsicum) simmered in a freshly roasted Kolhapuri masala coconut-chili paste.</div>
+        <div class="dish-taste">Fiery &amp; Smoky, Coconut-Rich, Bold</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
   </div>
 
-  <!-- NON-VEG MAINS -->
   <div class="cat-hd">
     <div class="cat-line cat-line-l"></div>
-    <div class="cat-hd-pill pill-nveg">🍗 Non-Veg Mains</div>
+    <div class="cat-hd-pill pill-paneercat">🧀 Paneer</div>
     <div class="cat-line cat-line-r"></div>
   </div>
 
   <div class="grid2">
-
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Chicken Curry</span></div>
-        <div class="dish-cook">Clay Pot on Charcoal</div>
-        <div class="dish-desc">Dhaba-style bone-in chicken — mustard oil to smoking, onion-tomato bhuno 20 mins, curd added in batches. Honest, bold, North Indian.</div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Shahi Paneer</span>
+          
+        </div>
+        
+        <div class="dish-desc">A royal curry prepared with a base of cashews, almonds, khoya, milk, and sweet spices like cardamom and saffron.</div>
+        <div class="dish-taste">Rich &amp; Royal, Mildly Sweet, Creamy</div>
       </div>
-      <div><div class="dish-price">₹ 350 / ₹ 520</div></div>
-    </div>
-
-    <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Chicken Kosha</span><span class="tag-sig">Signature</span></div>
-        <div class="dish-cook">Clay Pot on Charcoal · Slow Cooked 50 Min</div>
-        <div class="dish-desc">Bengali bhuno elevated — chicken pressed against clay wall, scraped back repeatedly until masala is completely absorbed. No water. No gravy. Just intense coating.</div>
+        <div class="dish-price">₹ 340</div>
       </div>
-      <div><div class="dish-price">₹ 430 / ₹ 620</div></div>
     </div>
-
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Chicken Laffa</span><span class="tag-sig">Signature</span></div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Paneer Makhani</span>
+          <span class="tag-fav">House Favourite</span>
+        </div>
+        
+        <div class="dish-desc">Soft paneer cubes simmered in a buttery, silky tomato and cashew-based gravy, finished with fresh cream and kasuri methi.</div>
+        <div class="dish-taste">Creamy &amp; Tangy, Mildly Sweet, Buttery</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Paneer Pasanda</span>
+          
+        </div>
+        
+        <div class="dish-desc">Paneer slices stuffed with dry fruits, nuts, and khoya, pan-fried, and served in a creamy onion-cashew gravy.</div>
+        <div class="dish-taste">Rich &amp; Nutty, Mildly Sweet, Indulgent</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Paneer Methi Malai</span>
+          
+        </div>
+        
+        <div class="dish-desc">Paneer cooked with fresh fenugreek leaves (methi) in a rich cream and cashew sauce.</div>
+        <div class="dish-taste">Creamy &amp; Bittersweet, Aromatic, Mild</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Kadai Paneer</span>
+          <span class="tag-fav">House Favourite</span>
+        </div>
+        
+        <div class="dish-desc">Paneer, bell peppers, and onions tossed in a thick, spicy tomato gravy flavored with freshly ground whole kadai masala (coriander and dry red chilies).</div>
+        <div class="dish-taste">Spicy &amp; Chunky, Robust, Freshly-Pounded Masala</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Paneer Kolhapuri</span>
+          
+        </div>
+        
+        <div class="dish-desc">A spicy Maharashtrian curry made with a freshly roasted, pungent Kolhapuri masala containing dry coconut and red chilies.</div>
+        <div class="dish-taste">Fiery &amp; Smoky, Coconut-Rich, Bold</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Paneer Lababdar</span>
+          
+        </div>
+        
+        <div class="dish-desc">Paneer cubes cooked in a tangy tomato-cashew base enriched with grated paneer, giving the gravy a distinct grainy texture.</div>
+        <div class="dish-taste">Rich &amp; Buttery, Velvety, Mildly Sweet</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Palak Paneer</span>
+          
+        </div>
+        
+        <div class="dish-desc">Tender paneer cubes folded into a smooth, blanched spinach purée tempered with garlic, cumin, and green chilies.</div>
+        <div class="dish-taste">Earthy &amp; Mild, Wholesome, Creamy</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cat-hd">
+    <div class="cat-line cat-line-l"></div>
+    <div class="cat-hd-pill pill-soya">🍢 Soya Chaap</div>
+    <div class="cat-line cat-line-r"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Soya Malai Chaap Curry</span>
+          
+        </div>
+        
+        <div class="dish-desc">Grilled or pan-roasted soya chaap pieces simmered in a silky gravy made from cashew paste, fresh cream, yogurt, and cardamom.</div>
+        <div class="dish-taste">Rich &amp; Creamy, Mild, Comforting</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 260</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Shahi Soya Chaap Curry</span>
+          
+        </div>
+        
+        <div class="dish-desc">Soya chaap cooked in an imperial Mughlai gravy enriched with almonds, cashews, saffron milk, and gentle aromatic spices.</div>
+        <div class="dish-taste">Rich &amp; Royal, Mildly Sweet, Creamy</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 260</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Kadai Soya Chaap</span>
+          <span class="tag-fav">House Favourite</span>
+        </div>
+        
+        <div class="dish-desc">Soya chaap cooked with capsicum and onion petals in a thick, rustic gravy flavored with freshly crushed coriander seeds and dry red chilies (kadai masala).</div>
+        <div class="dish-taste">Spicy &amp; Chunky, Robust, Freshly-Pounded Masala</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 260</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Soya Chaap Do Pyaza</span>
+          
+        </div>
+        
+        <div class="dish-desc">Features a double layer of onions—cooked into the gravy base and added as crunchy, caramelized onion petals alongside tender chaap pieces.</div>
+        <div class="dish-taste">Savory &amp; Onion-Forward, Rustic, Semi-Dry</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 260</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Kolhapri Soya Chaap</span>
+          
+        </div>
+        
+        <div class="dish-desc">A spicy Maharashtrian-style curry featuring a roasted coconut and dry red chili paste that imparts a rich red color and punchy spice.</div>
+        <div class="dish-taste">Fiery &amp; Smoky, Coconut-Rich, Bold</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cat-hd">
+    <div class="cat-line cat-line-l"></div>
+    <div class="cat-hd-pill pill-mush">🍄 Mushroom</div>
+    <div class="cat-line cat-line-r"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Kadai Mushroom</span>
+          
+        </div>
+        
+        <div class="dish-desc">Fresh mushrooms sautéed with colorful bell peppers in a coarsely ground tomato masala made with freshly roasted kadai spices.</div>
+        <div class="dish-taste">Spicy &amp; Chunky, Robust, Freshly-Pounded Masala</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 260</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Mushroom Do Pyaza</span>
+          
+        </div>
+        
+        <div class="dish-desc">Cooked using double the onions—added at two different stages (diced and as a paste) to give the curry a rich texture and natural sweetness.</div>
+        <div class="dish-taste">Savory &amp; Onion-Forward, Rustic, Semi-Dry</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 260</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Mushroom Chettinad</span>
+          
+        </div>
+        
+        <div class="dish-desc">Hailing from Tamil Nadu, this dish features mushrooms tossed in a freshly roasted, ground spice paste of black pepper, fennel, poppy seeds, and grated coconut.</div>
+        <div class="dish-taste">Fiery &amp; Aromatic, Complex Spice, Bold</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Mushroom Pepper Fry</span>
+          
+        </div>
+        
+        <div class="dish-desc">A South Indian semi-dry main or side dish featuring mushrooms stir-fried on high heat with crushed black pepper, curry leaves, and mustard seeds.</div>
+        <div class="dish-taste">Peppery &amp; Savory, Earthy, Semi-Dry</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 260</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dv">●</span>
+          <span class="dish-name">Mushroom Xacuti</span>
+          
+        </div>
+        
+        <div class="dish-desc">A classic coastal Goan preparation where mushrooms are cooked in a spiced, roasted coconut and poppy seed gravy accented with tamarind or kokum.</div>
+        <div class="dish-taste">Complex &amp; Aromatic, Coconut-Rich, Deeply Roasted Spice</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 280</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="group-divider">
+    <div class="gd-line"></div>
+    <div class="gd-label nonveg">🍗 Non-Vegetarian Mains</div>
+    <div class="gd-line r"></div>
+  </div>
+
+  <div class="cat-hd">
+    <div class="cat-line cat-line-l"></div>
+    <div class="cat-hd-pill pill-chicken">🍗 Chicken</div>
+    <div class="cat-line cat-line-r"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Butter Chicken</span>
+          <span class="tag-fav">House Favourite</span>
+        </div>
+        
+        <div class="dish-desc">Tandoori-grilled chicken simmered in a velvety tomato, butter, and cashew gravy.</div>
+        <div class="dish-taste">Rich, creamy, mildly sweet with a smoky tang.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 350 / ₹ 650</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Chettinad Chicken Curry</span>
+          
+        </div>
+        
+        <div class="dish-desc">A classic Tamil curry made with freshly roasted, stone-ground whole spices and coconut.</div>
+        <div class="dish-taste">Fiery, peppery, highly aromatic, and robustly spiced.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 350 / ₹ 650</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Murgh Kolhapuri</span>
+          
+        </div>
+        
+        <div class="dish-desc">A fiery Maharashtrian curry made with a special dark roasted spice blend (Kolhapuri masala).</div>
+        <div class="dish-taste">Intensely hot, pungent, smoky, and deeply savory.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 350 / ₹ 650</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Guntoor Chicken</span>
+          
+        </div>
+        
+        <div class="dish-desc">A scorching-hot Andhra Pradesh curry cooked with poppy seed paste and green chili base.</div>
+        <div class="dish-taste">Fiery, sharp, peppery, with an intense heat profile.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 350 / ₹ 650</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Pepper Chicken</span>
+          
+        </div>
+        
+        <div class="dish-desc">A minimalist, fiery Naga curry cooked with fermented bamboo shoots and Raja Mircha.</div>
+        <div class="dish-taste">Extremely spicy, pungent, smoky, with fermented umami notes.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 350 / ₹ 650</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Chicken Rara</span>
+          
+        </div>
+        
+        <div class="dish-desc">A rustic dhaba-style chicken curry finished with minced meat stirred through the gravy for extra body and richness.</div>
+        <div class="dish-taste">Robust, rustic, savory, moderately spiced with a deeper meaty richness.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 410 / ₹ 780</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Kadai Chicken</span>
+          <span class="tag-fav">House Favourite</span>
+        </div>
+        
+        <div class="dish-desc">Chicken cooked in a coarsely-pounded kadai masala with capsicum, onion and tomato for a chunky, robust semi-dry curry.</div>
+        <div class="dish-taste">Spicy, chunky, robustly spiced with fresh coriander-seed aroma.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 350 / ₹ 650</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Chicken Curry</span>
+          
+        </div>
+        
+        <div class="dish-desc">A simple, home-style everyday chicken curry in a well-browned onion-tomato gravy.</div>
+        <div class="dish-taste">Mild-to-medium spiced, savory, comforting, onion-forward.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 320 / ₹ 580</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Tawa Chicken</span>
+          
+        </div>
+        <div class="dish-cook">Tawa Cooked</div>
+        <div class="dish-desc">Boneless chicken pan-seared on a hot tawa with onions, capsicum and a tangy chaat masala finish.</div>
+        <div class="dish-taste">Tangy, savory, semi-dry, with a lightly charred griddle flavour.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 320 / ₹ 580</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cat-hd">
+    <div class="cat-line cat-line-l"></div>
+    <div class="cat-hd-pill pill-mutton">🐐 Mutton</div>
+    <div class="cat-line cat-line-r"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Mutton Rogan Josh</span>
+          <span class="tag-sig">Signature</span>
+        </div>
+        
+        <div class="dish-desc">The prized jewel of Kashmiri cuisine; tender mutton braised in an alkanet root/chili gravy.</div>
+        <div class="dish-taste">Warm, aromatic, deeply savory, moderately spicy.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 540 / ₹ 980</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Mutton Khosha</span>
+          
+        </div>
+        <div class="dish-cook">Slow Braised</div>
+        <div class="dish-desc">Slow-braised Bengali mutton curry cooked until the gravy turns dark and clings to the meat.</div>
+        <div class="dish-taste">Rich, velvety, sweet-savory, deeply spiced and caramelized.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 540 / ₹ 980</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Nihari</span>
+          <span class="tag-sig">Signature</span>
+        </div>
         <div class="dish-cook">Slow Cooked</div>
-        <div class="dish-desc">Cheese &amp; mayo marinated chicken thigh with drumstick, slow-cooked 40 mins in cream &amp; cashews with Tandoor Mayo.</div>
+        <div class="dish-desc">A slow-cooked, velvety stew featuring shank meat and marrow, thickened with flour.</div>
+        <div class="dish-taste">Rich, silky, warming, complexly spiced with floral notes.</div>
       </div>
-      <div><div class="dish-price">₹ 450 / ₹ 720</div></div>
+      <div>
+        <div class="dish-price">₹ 540 / ₹ 980</div><div class="dish-price-note">Half / Full</div>
+      </div>
     </div>
-
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Chicken Rara</span></div>
-        <div class="dish-cook">Clay Pot on Charcoal · 60 Min</div>
-        <div class="dish-desc">Bone-in chicken AND chicken mince together — the mince dissolves into the gravy creating extraordinary body. Double technique, triple intensity.</div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Mysore Mutton Curry</span>
+          
+        </div>
+        
+        <div class="dish-desc">A rich Karnataka dish made with poppy seeds, dry coconut, and warm spices.</div>
+        <div class="dish-taste">Robust, thick-gravied, medium-spicy with nutty body.</div>
       </div>
-      <div><div class="dish-price">₹ 350 / ₹ 550</div></div>
+      <div>
+        <div class="dish-price">₹ 540 / ₹ 980</div><div class="dish-price-note">Half / Full</div>
+      </div>
     </div>
-
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Butter Chicken</span><span class="tag-fav">House Favourite</span></div>
-        <div class="dish-cook">Charcoal Tikka · Makhani Gravy</div>
-        <div class="dish-desc">Charcoal-grilled tikka added to slow-reduced makhani gravy of charred tomatoes, cashew &amp; double butter. Cream off heat only — never boiled.</div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Tambda Rassa</span>
+          
+        </div>
+        
+        <div class="dish-desc">A fiery, bone-broth-based red mutton curry famous across Maharashtra.</div>
+        <div class="dish-taste">Fiery, thin, peppery, intensely rich and meaty.</div>
       </div>
-      <div><div class="dish-price">₹ 350 / ₹ 550</div></div>
+      <div>
+        <div class="dish-price">₹ 540 / ₹ 980</div><div class="dish-price-note">Half / Full</div>
+      </div>
     </div>
-
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Kadai Chicken</span><span class="tag-fav">House Favourite</span></div>
-        <div class="dish-cook"></div>
-        <div class="dish-desc">Juicy chicken pieces cooked with crunchy bell peppers and onions in a thick, semi-dry tomato gravy infused with freshly crushed coriander seeds and dried red chilies.</div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Chettinad Mutton Chukka</span>
+          
+        </div>
+        
+        <div class="dish-desc">A pan-roasted semi-dry mutton dish heavily seasoned with freshly ground black pepper.</div>
+        <div class="dish-taste">Peppery, hot, dry-roasted, aromatic.</div>
       </div>
-      <div><div class="dish-price">₹ 350 / ₹ 550</div></div>
-    </div>
-
-    <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Guntur Chicken</span><span class="tag-fav">House Favourite</span></div>
-        <div class="dish-cook"></div>
-        <div class="dish-desc">A fiery Andhra classic featuring juicy chicken stir-fried with potent Guntur red chilies and aromatic curry leaves.</div>
+        <div class="dish-price">₹ 540 / ₹ 980</div><div class="dish-price-note">Half / Full</div>
       </div>
-      <div><div class="dish-price">₹ 350 / ₹ 550</div></div>
     </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Chicken Do Pyaza</span><span class="tag-fav">House Favourite</span></div>
-        <div class="dish-cook"></div>
-        <div class="dish-desc">Tender chicken pieces slow-cooked in a rich, savory gravy featuring onions prepared two ways—melted into the thick tomato base and tossed as crunchy, sweet petals.</div>
-      </div>
-      <div><div class="dish-price">₹ 350 / ₹ 550</div></div>
-    </div>
-    
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Masala Chicken</span><span class="tag-fav">House Favourite</span></div>
-        <div class="dish-cook"></div>
-        <div class="dish-desc">Tender chicken pieces slow-cooked in a rich, deeply flavorful onion and tomato gravy, infused with a traditional blend of aromatic North Indian spices.</div>
-      </div>
-      <div><div class="dish-price">₹ 350 / ₹ 550</div></div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Tawa Chicken</span><span class="tag-fav">House Favourite</span></div>
-        <div class="dish-cook"></div>
-        <div class="dish-desc">Juicy chicken pieces pan-seared on a traditional flat iron griddle (tawa) with a coarse, aromatic blend of chopped onions, fresh tomatoes, and freshly ground spices.</div>
-      </div>
-      <div><div class="dish-price">₹ 350 / ₹ 550</div></div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Kolapuri Chicken</span><span class="tag-fav">House Favourite</span></div>
-        <div class="dish-cook"></div>
-        <div class="dish-desc">A fiery Maharashtrian specialty. Tender chicken pieces slow-cooked in a rich, dark gravy made from a robust blend of deeply roasted spices and grated dry coconut.</div>
-      </div>
-      <div><div class="dish-price">₹ 350 / ₹ 550</div></div>
-    </div>
-
-    
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Mutton Rogan Josh</span></div>
-        <div class="dish-cook">Clay Pot · 90-Min Slow Cook</div>
-        <div class="dish-desc">Kashmiri classic — mustard oil, Kashmiri red chilli (colour, not heat), whole spices &amp; slow-cooked mutton on bone for 90 minutes. No onion in the traditional method.</div>
-      </div>
-      <div><div class="dish-price">₹ 450 / ₹ 750</div></div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Mutton Kosha</span><span class="tag-sig">Signature</span></div>
-        <div class="dish-cook">Clay Pot on Charcoal · 90-Min Slow Cook</div>
-        <div class="dish-desc">Bengali bhuno elevated — mutton pressed against clay wall &amp; scraped back repeatedly until masala is completely absorbed. When you tip the pot — nothing moves. That is perfection.</div>
-      </div>
-      <div><div class="dish-price">₹ 540 / ₹ 720</div></div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Mutton Rara</span></div>
-        <div class="dish-cook">Clay Pot on Charcoal · 75 Min</div>
-        <div class="dish-desc">Mutton bone-in &amp; mutton mince together — mince renders into gravy creating a sauce so thick and rich it barely qualifies as a curry. Best with torn paratha.</div>
-      </div>
-      <div><div class="dish-price">₹ 570 / ₹ 780</div></div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Mutton Nihari</span></div>
-        <div class="dish-cook"></div>
-        <div class="dish-desc">An iconic royal Mughlai stew featuring tender, melt-in-your-mouth mutton slow-cooked overnight in a rich, velvety broth infused with a complex blend of traditional spices.</div>
-      </div>
-      <div><div class="dish-price">₹ 570 / ₹ 780</div></div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Mutton Kolapuri</span></div>
-        <div class="dish-cook"></div>
-        <div class="dish-desc">A fiery Maharashtrian specialty. Tender cuts of mutton slow-cooked in a rich, dark gravy made from a robust blend of deeply roasted spices and grated dry coconut.</div>
-      </div>
-      <div><div class="dish-price">₹ 570 / ₹ 780</div></div>
-    </div>
-    
   </div>
 
-  <div class="combo">
-    <div>
-      <div class="combo-title">Veg Economy Thali</div>
-      <div class="combo-desc">Dal · Paneer · 4 Roti · Rice · Salad · Sweet — Kitchen's best of the day</div>
-    </div>
-    <div class="combo-price">₹ 150</div>
+  <div class="cat-hd">
+    <div class="cat-line cat-line-l"></div>
+    <div class="cat-hd-pill pill-fish">🐟 Fish &amp; Seafood</div>
+    <div class="cat-line cat-line-r"></div>
   </div>
 
-
-  <div class="combo">
-    <div>
-      <div class="combo-title">Non-Veg Eco Thali</div>
-      <div class="combo-desc">Dal · Chicken · 4 Roti · Rice · Salad · Sweet — Kitchen's best of the day</div>
+  <div class="grid2">
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Goan Fish Curry</span>
+          
+        </div>
+        
+        <div class="dish-desc">The staple everyday Goan fish curry cooked with freshly ground coconut and Kokum.</div>
+        <div class="dish-taste">Tangy, creamy, mildly spicy with refreshing Kokum sourness.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 540 / ₹ 980</div><div class="dish-price-note">Half / Full</div>
+      </div>
     </div>
-    <div class="combo-price">₹ 220</div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Shorshe Ilish</span>
+          <span class="tag-sig">Signature</span>
+        </div>
+        
+        <div class="dish-desc">Hilsa fish gently simmered in a sharp, pungent yellow and black mustard paste.</div>
+        <div class="dish-taste">Pungent, sharp, fiery, deeply rich in fish oil flavor.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 350 / ₹ 650</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Fish Curry</span>
+          
+        </div>
+        
+        <div class="dish-desc">Mustard-coated fried fish cooked in a rustic mustard-and-garlic-based yellow gravy.</div>
+        <div class="dish-taste">Sharp, pungent, savory, and rustic.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 350 / ₹ 650</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Malvani Fish Curry</span>
+          
+        </div>
+        
+        <div class="dish-desc">A coastal Maharashtra fish dish made with fresh coconut, coconut milk, and Kokum.</div>
+        <div class="dish-taste">Smoky, spicy, creamy with tart coconut notes.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 540 / ₹ 980</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
+    <div class="dish">
+      <div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Machha Besara</span>
+          
+        </div>
+        
+        <div class="dish-desc">Odia-style fried fish cooked in a light mustard and dried mango (ambula) sauce.</div>
+        <div class="dish-taste">Tangy, sharp mustard kick, savory and light.</div>
+      </div>
+      <div>
+        <div class="dish-price">₹ 350 / ₹ 650</div><div class="dish-price-note">Half / Full</div>
+      </div>
+    </div>
   </div>
+
 </div>
-
 </section>
 
-<!-- ══════════════════════════════════════════ HAANDI -->
 <section class="section" id="sec-haandi">
 <div class="wrap">
 
   <div class="haandi-note">
     <div style="font-family:'Dancing Script',cursive;font-size:28px;color:var(--orange);margin-bottom:8px;">The Haandi Experience</div>
-    <div class="haandi-note-text">The haandi is sealed with atta dough pressed firmly around the rim. Steam cycles inside for 25–90 minutes, driving masala flavours into every fibre. The seal is broken at your table. That moment — the cloud of aromatic steam — is why you came to Dum &amp; Desi.</div>
-    <div style="margin-top:10px;font-size:11px;color:rgba(245,124,0,0.6);letter-spacing:0.1em;text-transform:uppercase;font-weight:700;">⏱ Please allow 45–90 minutes · Sealed &amp; opened at your table</div>
+    <div class="haandi-note-text">The haandi is sealed and slow dum-cooked in its own juices and mustard oil — no added water — driving deep, smoky flavour into every fibre. The seal is broken at your table.</div>
+    <div style="margin-top:10px;font-size:11px;color:rgba(245,124,0,0.6);letter-spacing:0.1em;text-transform:uppercase;font-weight:700;">⏱ Please allow 45–70 minutes · Sealed &amp; opened at your table</div>
   </div>
 
   <div class="cat-hd">
     <div class="cat-line cat-line-l"></div>
-    <div class="cat-hd-pill pill-haandi">🏺 Haandi — House Favourites</div>
+    <div class="cat-hd-pill pill-haandi">🏺 Haandi — Sealed &amp; Dum-Cooked</div>
     <div class="cat-line cat-line-r"></div>
   </div>
 
   <div class="grid2">
-
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dv">●</span><span class="dish-name">Paneer Haandi</span><span class="tag-fav">House Favourite</span></div>
-        <div class="dish-cook">Clay Haandi · Charcoal · Sealed 25 Min</div>
-        <div class="dish-desc">Paneer in cashew-cream-tomato gravy with saffron &amp; whole spices. Sealed steam softens paneer from within. Saffron-cream cloud on opening — pure theatre.</div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Champaran Chicken Ahuna</span>
+          
+        </div>
+        <div class="dish-cook">Dum Cooked</div>
+        <div class="dish-desc">Bihar's famous handi-cooked chicken, sealed and slow dum-cooked in its own juices and mustard oil for a deep smoky flavour.</div>
+        <div class="dish-taste">Smoky, robust, pungent mustard-oil notes, deeply savory.</div>
       </div>
-      <div><div class="dish-price">₹ 300</div></div>
+      <div>
+        <div class="dish-price">₹ 450 / ₹ 840</div><div class="dish-price-note">Half / Full</div>
+      </div>
     </div>
-
     <div class="dish">
       <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Egg Haandi</span><span class="tag-fav">House Favourite</span></div>
-        <div class="dish-cook">Clay Haandi · Charcoal · Sealed 20 Min</div>
-        <div class="dish-desc">Golden-fried whole eggs — pricked &amp; marinated — in deep bhuna masala haandi. Sealed cook drives masala into the egg's pricked surface. A dramatic tableside reveal.</div>
-      </div>
-      <div><div class="dish-price">₹ 380</div></div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Chicken Haandi</span><span class="tag-fav">House Favourite</span></div>
-        <div class="dish-cook">Clay Haandi · Charcoal · Sealed 28 Min</div>
-        <div class="dish-desc">Bone-in chicken in triple-curd, cream &amp; Kashmiri chilli gravy. 28 minutes sealed on charcoal — collagen loosens, bone releases gelatin into gravy. Opened at table.</div>
-      </div>
-      <div><div class="dish-price">₹ 350 / ₹ 560</div></div>
-    </div>
-
-    <div class="dish">
-      <div>
-        <div class="dish-name-row"><span class="d-dot dnv">●</span><span class="dish-name">Mutton Haandi</span><span class="tag-sig">Signature</span><span class="tag-fav">House Favourite</span></div>
-        <div class="dish-cook">Clay Haandi · Charcoal · Sealed 90 Min</div>
-        <div class="dish-desc">Mutton shank &amp; ribs in Mughal gravy — caramelized onion, triple curd, cream &amp; saffron. 90 minutes sealed. Collagen becomes gelatin. When the seal breaks at your table, the room knows.</div>
+        <div class="dish-name-row">
+          <span class="d-dot dnv">●</span>
+          <span class="dish-name">Champaran Mutton Ahuna</span>
+          
+        </div>
+        <div class="dish-cook">Dum Cooked</div>
+        <div class="dish-desc">Bihar's famous handi-cooked mutton, sealed and slow dum-cooked in its own juices and mustard oil for a deep smoky flavour.</div>
+        <div class="dish-taste">Smoky, robust, pungent mustard-oil notes, deeply savory, rich.</div>
       </div>
       <div>
-        <div class="dish-price">₹ 660 / ₹ 1300</div>
-        <div class="dish-price-note"></div>
+        <div class="dish-price">₹ 580 / ₹ 1,100</div><div class="dish-price-note">Half / Full</div>
       </div>
     </div>
-
   </div>
 
 </div>
 </section>
 
-<!-- ══════════════════════════════════════════ BREADS & RICE -->
 <section class="section" id="sec-breads">
 <div class="wrap">
 
@@ -1518,6 +2508,8 @@ body {
 </section>
 
 <!-- ══════════════════════════════════════════ BEVERAGES -->
+
+
 <section class="section" id="sec-beverages">
 <div class="wrap">
 
@@ -1644,12 +2636,13 @@ body {
 </div>
 </section>
 
+
 <!-- ══════════════════════════════════════════ FOOTER -->
 <div class="footer">
   <div class="footer-logo">Dum &amp; Desi Resto-</div>
   <div class="footer-rule"><div class="fr-line"></div><div class="fr-d"></div><div class="fr-line"></div></div>
   <div class="footer-phone">📞 8445307660</div>
-  <div class="footer-addr">GF-01, Runway Suits, Gaur Yamuna City · Yamuna Expressway · Greater Noida</div>
+  <div class="footer-addr">GFC-01, Runway Suits, Gaur Yamuna City · Yamuna Expressway · Greater Noida</div>
   <div style="display:flex;gap:10px;justify-content:center;margin:12px 0;flex-wrap:wrap;">
     <span class="cbadge">🍽 Dine-In</span>
     <span class="cbadge">🛵 Delivery Available</span>
